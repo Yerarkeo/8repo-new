@@ -74,3 +74,6 @@ composer install
 # Badge
 [![app](https://img.shields.io/badge/Learning_Makrdown-tutorial-green)](https://pathmazing.com)
 
+# Contributor
+- [@Yerarkeo](https://github.com/Yerarkeo) - Student
+
